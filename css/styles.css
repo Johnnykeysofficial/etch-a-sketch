@@ -1,0 +1,48 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  padding: 24px;
+  background-color: rgb(123, 119, 119);
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: white;
+}
+
+#main {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+#grid-container {
+  display: grid;
+  width: 475px;
+  height: 475px;
+  border: 2px solid white;
+}
+
+.grid-cell {
+  border: 1px solid #ccc;
+  background-color: white;
+}
+
+button,
+input[type="color"],
+input[type="number"] {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #888;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: white;
+  color: black;
+  transition: 0.5s ease-in-out;
+}
